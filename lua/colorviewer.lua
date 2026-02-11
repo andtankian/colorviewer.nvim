@@ -231,7 +231,7 @@ vim.api.nvim_create_autocmd({ "TextChanged", "BufWrite", "BufEnter" }, {
   pattern = {
     "*.css", "*.scss", "*.less", "*.styl",
     "*.html", "*.htm",
-    "*.js", "*.jsx", "*.ts", "*.tsx",
+    "*.js", "*.jsx", "*.ts", "*.tsx", ".mjs", ".cjs",
     "*.vue", "*.svelte",
   },
   callback = function(args)
